@@ -1,4 +1,4 @@
-## 12th June 8am UTC
+## 12th June 8am PST
 
 * Kubecon EU review. 
   * Danny and Alex presented at Kubecon
