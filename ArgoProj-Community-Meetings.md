@@ -1,4 +1,4 @@
-## Web 10th Jul 8am PST
+## Wed 10th Jul 8am PST
 
 * How to get involved:
   * Why would you want to do this?
