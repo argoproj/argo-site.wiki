@@ -1,7 +1,5 @@
-## 12th June 8am PST
+## Web 10th Jul 8am PST
 
-* Kubecon EU review. 
-  * Danny and Alex presented at Kubecon
 * How to get involved:
   * Why would you want to do this?
   * Documentation for developers.
