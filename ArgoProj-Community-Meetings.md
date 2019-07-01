@@ -10,4 +10,5 @@
 * Argo CD roadmap.
 * The new Experiments CRD.
 * Tekton and Argo CD demo.
+* The plan for office hours.
 
