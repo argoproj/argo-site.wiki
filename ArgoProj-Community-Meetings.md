@@ -1,4 +1,4 @@
-## Wed 10th Jul 8am PST
+### Wed 10th Jul 8am PST (3pm UTC)
 
 * How to get involved:
   * Why would you want to do this?
@@ -8,7 +8,6 @@
   * Argo Labs
   * What we'd like help with
 * Argo CD roadmap.
-* Workflow 2.4 (tentative).
-* Experiments CRD.
-* Tekton Task Demo.
+* The new Experiments CRD.
+* Tekton and Argo CD demo.
 
