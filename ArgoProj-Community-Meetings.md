@@ -6,7 +6,9 @@
   * Integrating into the REST API
   * Getting help.
   * Argo Labs
+  * What we'd like help with
+* Argo CD roadmap.
 * Workflow 2.4 (tentative).
-* No roadmap.
-* No rollouts.
+* Experiments CRD.
+* Tekton Task Demo.
 
