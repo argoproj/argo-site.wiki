@@ -1,8 +1,8 @@
 ### Wed 14th Jul 8am PST (3pm UTC)
 
-Topics TDB
-
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
+
+Topics TBD
 
 ### Wed 10th Jul 8am PST (3pm UTC)
 
