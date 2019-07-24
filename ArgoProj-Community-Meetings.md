@@ -2,7 +2,7 @@
 
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
-* Argo Workflows 2.4 demo (Bala):
+* Argo Workflows v2.4 demo (Bala):
   * Workflow Templates - the ability to compose workflows
   * Persistance - the ability to offload workflow state into a database, for longer history, or support large workflows (>1MB)
 * Argo Labs:
