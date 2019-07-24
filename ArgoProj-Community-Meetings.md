@@ -7,7 +7,7 @@
   * Persistance - the ability to offload workflow state into a database, for longer history, or support large workflows (>1MB)
 * Argo Labs:
   * Project tokens CRD (Danny + Dillen)
-* Argo CD v1.2 demo:
+* Argo CD v1.2 demo (Alex C):
   * Private repo enhancements (Jann??)
   * Status badge - displaying sync status
   * App diff - displaying whole app diffs
