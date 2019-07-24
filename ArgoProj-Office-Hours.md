@@ -1,1 +1,3 @@
-Next: 10am Aug 8th
+### Thu 10th Aug 10am PST (5pm UTC)
+
+[Join Meeting Using Zoom](https://zoom.us/j/284437230)
