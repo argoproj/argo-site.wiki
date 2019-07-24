@@ -1,8 +1,17 @@
-### Wed 14th Jul 8am PST (3pm UTC)
+### Wed 14th Aug 8am PST (3pm UTC)
 
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
-Topics TBD
+* Argo Workflows 2.4 demo (Bala):
+  * Workflow Templates - the ability to compose workflows
+  * Persistance - the ability to offload workflow state into a database, for longer history, or support large workflows (>1MB)
+* Argo Labs:
+  * Project tokens CRD (Danny + Dillen)
+* Argo CD v1.2 demo:
+  * Private repo enhancements (Jann??)
+  * Status badge - displaying sync status
+  * App diff - displaying whole app diffs
+  * Revision metadata - show what commit was synced
 
 ### Wed 10th Jul 8am PST (3pm UTC)
 
