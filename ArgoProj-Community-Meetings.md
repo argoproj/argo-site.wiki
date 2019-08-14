@@ -1,6 +1,12 @@
-### Wed 14th Aug 8am PST (3pm UTC)
+### Wed 11th Sep 8am PST (3pm UTC)
 
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
+
+Topics TBD.
+
+### Wed 14th Aug 8am PST (3pm UTC)
+
+[YouTube Video Recording](https://youtu.be/4GJsGrYAgGI)
 
 * Argo Workflows v2.4 demo (Bala):
   * Workflow Templates - the ability to compose workflows
