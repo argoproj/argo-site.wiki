@@ -1,3 +1,5 @@
+Every second Wednesday.
+
 ### Wed 11th Sep 8am PST (3pm UTC)
 
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
