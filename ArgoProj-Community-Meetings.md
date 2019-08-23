@@ -1,4 +1,4 @@
-Every second Wednesday.
+Second Wednesday of the month.
 
 ### Wed 11th Sep 8am PST (3pm UTC)
 
