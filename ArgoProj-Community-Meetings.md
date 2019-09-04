@@ -13,7 +13,7 @@ Topics TBD.
 * Argo Workflows v2.4 demo (Bala):
   * Workflow Templates - the ability to compose workflows
   * Persistence - the ability to offload workflow state into a database, for long history, or support large workflows (>1MB)
-  * WorkflowTemplate CRD (Daisuke)
+  * Workflow Template CRD (Daisuke)
 * Argo Labs:
   * Project tokens CRD (Danny + Dillen)
 * Argo CD v1.2 demo (Alex C):
