@@ -1,5 +1,9 @@
 Second Wednesday of the month.
 
+### Wed 9th Oct 8am PST (3pm UTC)
+
+TBD
+
 ### Wed 11th Sep 8am PST (3pm UTC)
 
 Cancelled.
