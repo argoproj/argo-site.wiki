@@ -2,12 +2,16 @@ Second Wednesday of the month.
 
 ### Wed 11th Sep 8am PST (3pm UTC)
 
+Cancelled.
+
+<!--
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
 * Argo CD v1.3 preview:
   * 1st-class support for Helm apps
   * Monitoring namespaces using Namespace View
 * More TBD
+-->
 
 ### Wed 14th Aug 8am PST (3pm UTC)
 
