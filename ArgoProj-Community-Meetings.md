@@ -5,7 +5,7 @@ Second Wednesday of the month.
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
 * Argo CD v1.3 preview:
-  * 1nh-class support for Helm apps
+  * 1st-class support for Helm apps
   * Monitoring namespaces using Namespace View
 * More TBD
 
