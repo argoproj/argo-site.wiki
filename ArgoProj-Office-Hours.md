@@ -7,3 +7,5 @@ Office hours are an opportunity to get help from Argo CD developers.
 * Thu 5th Sep 10am PST (5pm UTC)
 * Thu 22nd Aug 10am PST (5pm UTC)
 * Thu 8th Aug 10am PST (5pm UTC)
+
+http://bit.ly/argo-office-hours
