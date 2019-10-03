@@ -49,3 +49,4 @@ Cancelled.
 * Alex C - Argo CD roadmap.
 * Alex C - The plan for office hours.
 
+http://bit.ly/argo-cmty-meeting
