@@ -2,7 +2,11 @@ Second Wednesday of the month.
 
 ### Wed 9th Oct 8am PST (3pm UTC)
 
-TBD
+[Join Meeting Using Zoom](https://zoom.us/j/284437230)
+
+* Argo CD v1.3 demos
+  * Helm support
+  * Network view
 
 ### Wed 11th Sep 8am PST (3pm UTC)
 
