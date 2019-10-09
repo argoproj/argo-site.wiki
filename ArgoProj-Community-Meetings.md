@@ -5,15 +5,16 @@ Second Wednesday of the month.
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
 * Argo CD v1.3 demos
-  * Helm support
-  * Network view
+  * 1st-class Helm support including Hooks
+  * Orphan resources support
+  * User info page
+  * App label filtering
 
 ### Wed 11th Sep 8am PST (3pm UTC)
 
 Cancelled.
 
 <!--
-[Join Meeting Using Zoom](https://zoom.us/j/284437230)
 
 * Argo CD v1.3 preview:
   * 1st-class support for Helm apps
