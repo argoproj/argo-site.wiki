@@ -1,3 +1,5 @@
+**OFFICE HOURS ARE NO LONGER IN OPERATION**
+
 Office hours are an opportunity to get help from Argo CD developers.
 
 [Join Meeting Using Zoom](https://zoom.us/j/284437230)
