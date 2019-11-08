@@ -2,7 +2,7 @@ Second Wednesday of the month.
 
 ### Wed 13th Nov 8am PST (3pm UTC)
 
-TBD
+Canceled due to KubeCon.
 
 ### Wed 9th Oct 8am PST (3pm UTC)
 
