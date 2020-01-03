@@ -1,3 +1,8 @@
+We now have separate meetings:
+
+* [Argo CD](https://github.com/argoproj/argo-cd/wiki/Argo-CD-Community-Meetings)
+* [Argo Workflows](https://github.com/argoproj/argo/wiki/Argo-Workflows-Community-Meetings)
+
 Second Wednesday of the month.
 
 ### Wed 13th Nov 8am PST (3pm UTC)
