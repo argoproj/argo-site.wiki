@@ -8,4 +8,5 @@ http://bit.ly/argo-office-hours
 
 ## Did many people attend?
 
+* 05 Apr 2021 - 0 users
 * 24 Mar 2021 - 1 user
